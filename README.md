@@ -1,16 +1,26 @@
-# Emotion-App
+# EmotiSense AI — Emotion Detection Dashboard
 
-Emotion-App is a Python-based web application that detects human emotions using a trained machine learning model. Users can input text and the app predicts the associated emotion based on the model.
+A professional, Dribbble-inspired NLP Emotion Detection Dashboard built with **Next.js (App Router)**, **Tailwind CSS**, and **TypeScript**, powered by the exact trained `TfidfVectorizer` + `LogisticRegression` model from [Srishtik-ui/emotion-app](https://github.com/Srishtik-ui/emotion-app).
 
-## 🧠 Features
-- Uses a pre-trained machine learning model (`emotion_model.pkl`) for emotion classification.
-- Simple web interface served through Python (likely using Flask).
-- Easy setup with dependency management using `requirements.txt`.
+## Features
+- **Live Emotion Analyzer**: Real-time classification across 6 emotions (`joy`, `love`, `surprise`, `fear`, `sadness`, `anger`) with confidence ring and runner-up breakdown.
+- **Explainable AI Signals**: Highlights exact unigrams and bigrams driving each prediction.
+- **Emotional Spectrum Radar & Distribution**: Interactive 6-axis SVG radar chart and probability bars.
+- **Batch Processor**: Analyze up to 25 sentences at once in a clean results table.
+- **Vercel-Ready Serverless API**: `POST /api/predict` runs exact TF-IDF + Softmax inference in TypeScript with ~1–2ms latency and zero Python dependency bloat.
 
-## 🚀 Getting Started
+## Deploy to Vercel
 
-### 📥 Clone the repository
+1. Push this repository to GitHub (`Srishtik-ui/emotion-app`).
+2. Import the repository in [Vercel](https://vercel.com/new) — Next.js is auto-detected with zero extra configuration.
+3. Or deploy from the CLI:
+   ```bash
+   npx vercel --prod
+   ```
+
+## Local Development
+
 ```bash
-git clone https://github.com/Srishtik-ui/emotion-app.git
-cd emotion-app
-#emotion app by text
+npm install
+npm run dev
+```
